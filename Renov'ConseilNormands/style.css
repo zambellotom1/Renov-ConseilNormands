@@ -1,0 +1,301 @@
+.logo {  /* logo */
+  width: 120px;
+  position: fixed;   /* ou relative */
+  top: 40px;
+  left: 60px;
+  cursor: pointer;
+  z-index: 1001;}
+  .rectangle1 { /* Barre acceuil */
+    width: 1200px;
+    height: 40px;
+    background-color: #87b238;
+    border-radius: 10px;
+    position: fixed;
+    top: 80px;
+    left: 200px; 
+    z-index: 1001;}
+  .rectangle2 { /* Barre contact */
+    width: 500px;
+    height: 180px;
+    background-color: #87b238;
+    border-radius: 180px;
+    position: fixed;
+    top: 20px;
+    left: 1650px; 
+    z-index: 1000;}
+.conteneur {
+  position: fixed;   /* référence pour les boutons */
+  width: 400px;
+  height: 200px;}
+ .btn-texte {
+  position: fixed;   /* chaque bouton se déplace seul */
+  background: transparent;
+  border: none;
+  outline: none;
+  box-shadow: none;
+  padding: 0;
+  font-size: 16px;
+  font-weight: bold;
+  color: #0b4c80;
+  cursor: pointer;}
+  .b1 { /* acceuil */
+  top: 90px;
+  left: 240px;
+  z-index: 1001; /* priorité supérieure */}
+  .b2 { /* Prestation */
+  top: 90px;
+  left: 340px;
+  z-index: 1001; /* priorité supérieure */}
+  .b3 { /* photo */
+  top: 90px;
+  left: 460px;
+  z-index: 1001; /* priorité supérieure */}
+  .b4 { /* contact */
+    top: 90px;
+    left: 1700px;
+    font-size: 30px;
+     z-index: 1001; /* priorité supérieure */}
+  .b5 { /* isolation des Combles*/
+     position: absolute;
+     top: 2450px;
+     left: 200px;
+     font-size: 30px;
+     z-index: 1001;}
+  .b6 { /* isolation par Exterieur */
+     position: absolute;
+     top: 2450px;
+     left: 785px;
+     font-size: 30px;
+     z-index: 1001;}
+  .b7 { /* isolation des Mur */
+     position: absolute;
+     top: 2500px;
+     left: 199px;
+     font-size: 30px;
+     z-index: 1001;}
+  .b8 { /* Traitement de charpente */
+     position: absolute;
+     top: 2550px;
+     left: 200px;
+     font-size: 30px;
+     z-index: 1001;}
+  .b9 { /* VMI VMC */
+     position: absolute;
+     top: 2600px;
+     left: 199px;
+     font-size: 30px;
+     z-index: 1001;}
+  .b10 {/* Placo */
+     position: absolute;
+     top: 2650px;
+     left: 199px;
+     font-size: 30px;
+     z-index: 1001;}
+  .b11 {/* Electricité */
+     position: absolute;
+     top: 2700px;
+     left: 199px;
+     font-size: 30px;
+     z-index: 1001;}
+  .b12 {/* Peinture Interieur */
+     position: absolute;
+     top: 2500px;
+     left: 725px;
+     font-size: 30px;
+     z-index: 1001;}
+  .b13 {/* Entretien de Toitture */
+     position: absolute;
+     top: 2550px;
+     left: 795px;
+     font-size: 30px;
+     z-index: 1001;}
+  .b14 {/* Goutiere  */
+     position: absolute;
+     top: 2600px;
+     left: 865px;
+     font-size: 30px;
+     z-index: 1001;}
+  .b15 {/* Portail Portillon */
+     position: absolute;
+     top: 2650px;
+     left: 825px;
+     font-size: 30px;
+     z-index: 1001;}
+  .b16 {/* Serrurerie */
+     position: absolute;
+     top: 2700px;
+     left: 865px;
+     font-size: 30px;
+     z-index: 1001;}
+  .b17 {/* Plomberie  */
+     position: absolute;
+     top: 2450px;
+     left: 1430px;
+     font-size: 30px;
+     z-index: 1001;}
+  .b18 {/* Toitture  */
+     position: absolute;
+     top: 2500px;
+     left: 1430px;
+     font-size: 30px;
+     z-index: 1001;}
+  .b19 {/* Electricité */
+     position: absolute;
+     top: 2550px;
+     left: 1450px;
+     font-size: 30px;
+     z-index: 1001;}
+  .b20 {/* Contact : 06.29.89.58.74 */
+     position: fixed;
+     top: 85px;
+     left: 935px;
+     font-size: 30px;
+     z-index: 1001;}
+  .b21 { /* acceuil */
+     top: 90px;
+     left: 560px;
+     z-index: 1001; /* priorité supérieure */}
+  .b22 { /* electriciter */
+     position: absolute;
+     top: 2600px;
+     left: 1435px;
+     font-size: 30px;
+     z-index: 1001; /* priorité supérieure */}
+  .b23 { /* elec */
+     position: absolute;
+     font-size: 30px;
+     top: 4600px;
+     left: 130px;
+     z-index: 1001; /* priorité supérieure */}
+  .b24 { /* elec */
+     position: absolute;
+     top: 4600px;
+     font-size: 30px;
+     left: 730px;
+     z-index: 1001; /* priorité supérieure */}
+  .b25 { /* elec */
+     position: absolute;
+     font-size: 30px;
+     top: 4600px;
+     left: 1430px;
+     z-index: 1001; /* priorité supérieure */}
+  
+  
+.btn-texte:hover {
+  color: #0b4c80;}
+ .strong1 { /* texte un habitat plus sain plus economique plus confortable  */
+    color: #0b4c80;
+    font-size: 100px;
+    left: 350px;
+    font-family: open, sans-serif;
+    position: relative;
+    top: 320px;}
+ .strong2 { /* Electricité */
+    color: #0b4c80;
+    font-size: 30px;
+    left: 1390px;
+    font-family: open, sans-serif;
+    position: absolute;
+    top: 2750px;
+    z-index: 1001; /* priorité supérieure */}
+ .strong3 { 
+    color: #0b4c80;
+    font-size: 30px;
+    left: 1412px;
+    font-family: open, sans-serif;
+    position: absolute;
+    top: 2800px;
+    z-index: 1001; /* priorité supérieure */}
+
+.zone {
+  position: relative; /* référence pour les images */}
+ .img1 { /* image acceuil  */
+  position: relative;
+  width: 2000px;
+  top: -430px;
+  left: -20px;
+  z-index: -3;
+  transform: rotate(0deg); /* rotation */
+  transition: transform 0.4s ease;  /* animation fluide */}
+ .img2 { /* Notre histoire  */
+  position: relative;
+  width: 2000px;
+  top: -600px;
+  left: -10px;
+  z-index: 10; /* passe devant */
+  transform: rotate(00deg); /* rotation */
+  transition: transform 0.4s ease;  /* animation fluide */}
+ .img3 { /* Prestation */
+  position: relative;
+  width: 2000px;
+  top: -700px;
+  left: -010px;
+  z-index: 11; /* passe devant */
+  transform: rotate(00deg); /* rotation */
+  transition: transform 0.4s ease;  /* animation fluide */}
+ .img4 { /* fenetre */
+  position: relative;
+  width: 2000px;
+  top: -755px;
+  left: -010px;
+  z-index: 12; /* passe devant */
+  transform: rotate(00deg); /* rotation */
+  transition: transform 0.4s ease;  /* animation fluide */}
+ .img5 { /* isolation   */
+  position: relative;
+  width: 2000px;
+  top: -1000px;
+  left: -050px;
+  z-index: 13; /* passe devant */
+  transform: rotate(0deg); /* rotation */
+  transition: transform 0.4s ease;  /* animation fluide */}
+ .img6 {
+  position: relative;
+  width: 2000px;
+  top: -1050px;
+  left: -019px;
+  z-index: 12; /* passe devant */
+  transform: rotate(0deg); /* rotation */
+  transition: transform 0.4s ease;  /* animation fluide */}
+ .img7 {
+  position: relative;
+  width: 2000px;
+  top: -1060px;
+  left: -010px;
+  z-index: 10; /* passe devant */
+  transform: rotate(0deg); /* rotation */
+  transition: transform 0.4s ease;  /* animation fluide */}
+ .img8 {
+  position: relative;
+  width: 2000px;
+  top: -1150px;
+  left: 0px;
+  z-index: 17; /* passe devant */
+  transform: rotate(0deg); /* rotation */
+  transition: transform 0.4s ease;  /* animation fluide */}
+ .img10 {
+  position: relative;
+  width: 2000px;
+  top: -1550px;
+  left: 0px;
+  z-index: 19; /* passe devant */
+  transform: rotate(0deg); /* rotation */
+  transition: transform 0.4s ease;  /* animation fluide */}
+ .img9 {
+  position: relative;
+  width: 2000px;
+  top: -1350px;
+  left: 0px;
+  z-index: 19; /* passe devant */
+  transform: rotate(0deg); /* rotation */
+  transition: transform 0.4s ease;  /* animation fluide */}
+ .img11 {
+  position: relative;
+  width: 2000px;
+  top: -1560px;
+  left: 0px;
+  z-index: 19; /* passe devant */
+  transform: rotate(0deg); /* rotation */
+  transition: transform 0.4s ease;  /* animation fluide */}
+
+
